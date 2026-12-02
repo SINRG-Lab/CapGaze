@@ -1,0 +1,14 @@
+{
+  "main_participants": 15,
+  "pilot_participants": 6,
+  "remounts": 75,
+  "shape_trials": 300,
+  "ablation_participant_conditions": 60,
+  "grid_glide_participant_conditions": 375,
+  "models": 7,
+  "model_folds": 5,
+  "in_session_mean_deg": 2.0990369325038256,
+  "cross_session_mean_deg": 3.29436941428704,
+  "pilot_mean_deg": 15.652452414113277,
+  "shape_hits": 277
+}

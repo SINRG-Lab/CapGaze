@@ -1,0 +1,7 @@
+services:
+  artifact:
+    build: .
+    network_mode: none
+    volumes:
+      - .:/artifact
+    command: ["python", "analysis/paper_figures.py"]

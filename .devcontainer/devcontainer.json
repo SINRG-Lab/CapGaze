@@ -1,0 +1,8 @@
+{
+  "name": "CapGaze artifact evaluation",
+  "build": {"dockerfile": "../Dockerfile", "context": ".."},
+  "workspaceFolder": "/artifact",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/artifact,type=bind",
+  "containerEnv": {"PYTHON": "/usr/local/bin/python"},
+  "overrideCommand": true
+}

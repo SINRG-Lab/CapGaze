@@ -1,0 +1,8 @@
+model,participant_mean_deg,training_total_seconds
+Polynomial_Ridge,2.10,0.0161066939981538
+Random_Forest,2.82,7.43437890600035
+Gradient_Boosting,2.04,5.27452669100057
+SVR_RBF,2.14,7.5833586200024
+KNN_5,2.29,0.0129800619979505
+MLP,2.73,1.21444861700002
+Linear_Regression,2.83,0.00872484499996062

@@ -1,0 +1,10 @@
+item,quantity,value_or_part,purpose
+MCU,1,Teensy 3.2 MK20DX256,Five touchRead channels plus ADC and USB
+Electrodes,5,Insulated copper pads,Periocular capacitive coupling
+Frame,1,Existing adjustable printed frame,Hold electrodes reproducibly
+Reflective sensor,1,ROHM RPR-220,LED-off/on reflectance event channel
+LED series resistance,1,470 ohms or two 220 ohm resistors in series,Limit pin-10 current below 10 mA even at low LED forward voltage
+Collector pull-up,1,68 kilo-ohms,Convert phototransistor current to A0 voltage
+Bypass capacitor,1,100 nF ceramic,Local 3.3 V supply bypass
+Cable,1,USB data cable,Power and serial acquisition
+Electrode wiring,5,Short insulated leads with optional grounded shields,Reduce motion and environmental pickup

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the CapGaze paper."
+title: "CapGaze: Capacitive Sensing-based Eye Tracking on XR and AI Smart Glasses"
+type: software
+authors:
+  - family-names: Khalaf
+    given-names: Majd
+  - family-names: Chen
+    given-names: Guodong
+  - family-names: Hanson
+    given-names: Aidan
+  - family-names: Dasari
+    given-names: Mallesham
+license: MIT
+version: 1.0.0
+date-released: 2026-12-01

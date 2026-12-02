@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "sample_rate_hz": 525,
+  "seed": 2027,
+  "geometry": {
+    "width_px": 2560,
+    "height_px": 1440,
+    "width_mm": 597.73,
+    "height_mm": 336.22,
+    "eye_distance_mm": 600.0
+  },
+  "processing": {
+    "median_window": 25,
+    "ema_alpha": 0.2,
+    "ridge_alpha": 0.5,
+    "settle_seconds": 0.45,
+    "blink_sigma": 6.0,
+    "blink_min_counts": 55.0,
+    "calibration_settle_seconds": 0.25
+  },
+  "protocol": {
+    "baseline_seconds": 2.0,
+    "grid_side": 25,
+    "calibration_patterns": [
+      "horizontal",
+      "vertical",
+      "diagonal",
+      "reverse_horizontal",
+      "reverse_vertical"
+    ],
+    "glide_seconds": 0.1,
+    "calibration_hold_seconds": 0.38,
+    "test_targets": 20,
+    "test_hold_seconds": 1.2,
+    "seed": 301,
+    "hit_radius_px": 100,
+    "hit_fraction": 0.5,
+    "adaptation_grid_side": 7
+  }
+}
